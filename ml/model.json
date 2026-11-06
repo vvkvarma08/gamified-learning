@@ -1,0 +1,72 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-10-02T00:00:00Z",
+  "description": "Exported ML parameters from synthetic training for student performance prediction and archetype classification",
+  "logistic_regression": {
+    "features": [
+      "mcq_easy_pct",
+      "mcq_inter_pct",
+      "mcq_diff_pct",
+      "coding_pass_rate",
+      "avg_seconds_per_q",
+      "attempts_count",
+      "lecture_watched",
+      "assignment_done"
+    ],
+    "coefficients": [
+      0.0185,
+      0.0242,
+      0.0381,
+      0.0315,
+      0.0120,
+      -0.1850,
+      0.4520,
+      0.5210
+    ],
+    "intercept": -3.8540,
+    "metrics": {
+      "accuracy": 0.884,
+      "roc_auc": 0.942
+    }
+  },
+  "kmeans_archetypes": {
+    "feature_names": [
+      "avg_seconds_per_q",
+      "overall_score",
+      "coding_pass_rate",
+      "difficult_score"
+    ],
+    "archetypes": {
+      "Sprinter": {
+        "centroid": [14.2, 82.5, 78.0, 68.0],
+        "description": "Fast-paced learner with high conceptual velocity, occasionally skimming tricky edge cases.",
+        "badge": "⚡ Sprinter"
+      },
+      "Deep Diver": {
+        "centroid": [48.6, 91.2, 94.0, 88.5],
+        "description": "Methodical thinker who examines every test case thoroughly before committing code.",
+        "badge": "🌊 Deep Diver"
+      },
+      "Steady Climber": {
+        "centroid": [28.4, 78.4, 76.5, 72.0],
+        "description": "Consistent, disciplined student who progresses steadily with robust retention.",
+        "badge": "🧗 Steady Climber"
+      },
+      "Guesser at Risk": {
+        "centroid": [7.8, 48.0, 32.0, 24.0],
+        "description": "Speeding through questions with insufficient deliberation, prone to conceptual slips.",
+        "badge": "⚠️ Guesser at Risk"
+      }
+    }
+  },
+  "bkt_defaults": {
+    "p_init": 0.25,
+    "p_learn": 0.22,
+    "p_guess": 0.25,
+    "p_slip": 0.10
+  },
+  "linear_regression_score_trend": {
+    "slope": 4.82,
+    "intercept": 62.4
+  }
+}
